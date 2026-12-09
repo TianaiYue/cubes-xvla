@@ -1,0 +1,41 @@
+{
+  "enable": true,
+  "max_num_transforms": 1,
+  "random_order": false,
+  "tfs": {
+    "brightness": {
+      "weight": 1.0,
+      "type": "ColorJitter",
+      "kwargs": {
+        "brightness": [
+          0.25,
+          2.0
+        ]
+      }
+    },
+    "contrast": {
+      "weight": 1.0,
+      "type": "ColorJitter",
+      "kwargs": {
+        "contrast": [
+          0.25,
+          2.0
+        ]
+      }
+    },
+    "brightness_and_contrast": {
+      "weight": 1.0,
+      "type": "ColorJitter",
+      "kwargs": {
+        "brightness": [
+          0.25,
+          2.0
+        ],
+        "contrast": [
+          0.25,
+          2.0
+        ]
+      }
+    }
+  }
+}
